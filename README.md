@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hallo, ich bin Iman Zare 👋
 
-<!--
-**imzrcoding-alt/imzrcoding-alt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Entwickler aus Berlin mit einem Bachelor in Software Engineering Technology (Islamic Azad University).
+Ich suche einen Ausbildungsplatz als Fachinformatiker (Anwendungsentwicklung oder Daten- und Prozessanalyse) oder ein Praktikum.
 
-Here are some ideas to get you started:
+## Tech-Stack
+Python · Flask · Supabase · Render
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projekte
+Der Quellcode von One+ und Aria ist derzeit privat.
+
+### One+ · Lernplattform
+Full-Stack-Webanwendung (Python/Flask, Supabase, Render) als PWA.
+- Kursanmeldung
+- Echtzeit-Nachrichten mit Anzeige ungelesener Nachrichten
+- Bewertung von Lehrkräften
+- Avatar-Upload über Supabase Storage
+- Wochenkalender
+- Responsive Navigation
+
+[Zum Projekt](https://imzrcoding-alt.github.io/oneplus)
+
+### Aria · Persönlicher KI-Assistent
+Full-Stack-Webanwendung (Python/Flask, Supabase, Render) als PWA, mit KI-Anbindung über Groq.
+Aufgebaut mit Bereichen für KI-Chat, Notizen, Erinnerungen, Deutschlektionen und Informationen für Geflüchtete.
+
+## Weiterbildung
+Google AI Essentials (Coursera, 2026)
